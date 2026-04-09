@@ -1,0 +1,80 @@
+# Meraki MCP Tool Packages Configuration
+# The MCP server loads tools based on the MCP_TOOL_PACKAGE environment variable.
+# If MCP_TOOL_PACKAGE is not set, 'full' is loaded.
+
+none: []
+
+monitoring:
+  - list_organizations
+  - get_organization
+  - list_organization_networks
+  - list_organization_devices
+  - get_organization_device_statuses
+  - get_network
+  - get_network_clients
+  - get_network_traffic
+  - get_device
+  - get_device_clients
+  - get_device_uplink
+  - get_device_lldp_cdp
+  - list_ssids
+  - get_ssid
+  - list_switch_ports
+  - get_switch_port
+  - get_switch_port_statuses
+
+network_admin:
+  - list_organizations
+  - get_organization
+  - list_organization_networks
+  - list_organization_devices
+  - get_organization_device_statuses
+  - list_organization_admins
+  - get_network
+  - create_network
+  - update_network
+  - delete_network
+  - get_network_clients
+  - get_network_traffic
+  - get_device
+  - update_device
+  - get_device_clients
+  - get_device_uplink
+  - blink_device_leds
+  - reboot_device
+  - get_device_lldp_cdp
+  - list_ssids
+  - get_ssid
+  - update_ssid
+  - list_switch_ports
+  - get_switch_port
+  - update_switch_port
+  - get_switch_port_statuses
+
+full:
+  - list_organizations
+  - get_organization
+  - list_organization_networks
+  - list_organization_devices
+  - get_organization_device_statuses
+  - list_organization_admins
+  - get_network
+  - create_network
+  - update_network
+  - delete_network
+  - get_network_clients
+  - get_network_traffic
+  - get_device
+  - update_device
+  - get_device_clients
+  - get_device_uplink
+  - blink_device_leds
+  - reboot_device
+  - get_device_lldp_cdp
+  - list_ssids
+  - get_ssid
+  - update_ssid
+  - list_switch_ports
+  - get_switch_port
+  - update_switch_port
+  - get_switch_port_statuses
